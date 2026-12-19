@@ -7,7 +7,7 @@
 kohkohdak - Lead\
 2000park0 - Gear Models\
 kychggg - Gear Models\
-dhlee_0307\
+dhlee_0307 - Gear Models\
 klstdev - Map Models
 
 ## Coders
