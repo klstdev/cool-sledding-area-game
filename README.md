@@ -4,7 +4,7 @@ coded by me and 2000park0
 >2000park0
 
 ## Dev Lead (V1)
-kuminjun22
+>kuminjun22
 
 ## Modelers
 >kohkohdak - Lead\
