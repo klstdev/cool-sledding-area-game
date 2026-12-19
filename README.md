@@ -3,12 +3,15 @@ coded by me and 2000park0
 ## Owner
 >2000park0
 
+## Dev Lead (V1)
+kuminjun22
+
 ## Modelers
 >kohkohdak - Lead\
 >2000park0 - Gear\
 >kychggg - Gear, Maps\
 >dhlee_0307 - Gear\
->klstdev - Map Models
+>klstdev - Map
 
 ## Coders
 >klstdev - Lead\
