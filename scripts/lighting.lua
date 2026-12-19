@@ -1,3 +1,4 @@
+---@diagnostic disable: undefined-global
 --// lighting setting
 --// NOTE : if you see this please name your fucking model and your fucking scripts after editing Thank you 
 
