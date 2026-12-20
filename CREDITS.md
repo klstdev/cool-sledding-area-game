@@ -13,7 +13,7 @@ coded by me and 2000park0
 >dhlee_0307 - Gear\
 >klstdev - Map
 
-## Coders
+## Scripters
 >klstdev - Lead\
 >2000park0
 
