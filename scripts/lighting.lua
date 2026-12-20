@@ -11,7 +11,7 @@ if not atmosphere then
 end
 
 lighting.Brightness = 1.28
-lighting.LightingStyle = "Realistic" ---라이팅 스타일
+--// lighting.LightingStyle = "Realistic"
 lighting.ShadowSoftness = 0.08 ---그림자
 lighting.ClockTime = 10.8 ---시간
 lighting.GeographicLatitude = 49.006 ---위도
